@@ -1,0 +1,3 @@
+#usr/lib/*/pix/extensions/*.a
+usr/include/
+usr/lib/*/pkgconfig/
