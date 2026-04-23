@@ -1,0 +1,13 @@
+[Extension]
+Name=Desktop background
+Comment=Set the image as desktop background
+Authors=Pix Development Team
+Copyright=Copyright © 2009-2020 The Free Software Foundation, Inc.
+Version=@PIX_VERSION@
+Icon=desktop
+Category=List-Tool
+
+[Loader]
+Type=module
+API=@PIX_API_VERSION@
+After=image_viewer

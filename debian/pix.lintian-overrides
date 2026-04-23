@@ -1,0 +1,2 @@
+# blhc returns nothing
+pix: hardening-no-fortify-functions usr/lib/x86_64-linux-gnu/pix/extensions/liblist_tools.so
