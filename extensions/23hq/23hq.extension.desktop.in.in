@@ -1,0 +1,12 @@
+[Extension]
+Name=23
+Comment=Upload images to 23hq.com
+Authors=Pix Development Team
+Copyright=Copyright © 2011-2020 The Free Software Foundation, Inc.
+Version=@PIX_VERSION@
+Category=Exporter
+
+[Loader]
+Type=module
+API=@PIX_API_VERSION@
+Requires=importer;export_tools;flicker_utils

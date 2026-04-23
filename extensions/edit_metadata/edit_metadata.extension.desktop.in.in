@@ -1,0 +1,12 @@
+[Extension]
+Name=Edit metadata
+Comment=Allow to edit files metadata.
+Authors=Pix Development Team
+Copyright=Copyright © 2009-2020 The Free Software Foundation, Inc.
+Version=@PIX_VERSION@
+Category=Metadata
+
+[Loader]
+Type=module
+API=@PIX_API_VERSION@
+After=list_tools
