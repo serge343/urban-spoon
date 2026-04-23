@@ -1,0 +1,13 @@
+[Extension]
+Name=Burn CD/DVD
+Comment=Save files to an optical disc.
+Authors=Pix Development Team
+Copyright=Copyright © 2010-2020 The Free Software Foundation, Inc.
+Version=@PIX_VERSION@
+Icon=brasero
+Category=Exporter
+
+[Loader]
+Type=module
+API=@PIX_API_VERSION@
+Requires=export_tools
